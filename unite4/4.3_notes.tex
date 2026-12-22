@@ -1,0 +1,24 @@
+\documentclass{mmebernatchez}
+\lecon{4.3}\titrelecon{Les bissectrices d'angles}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
+\begin{document}
+
+\begin{aretenir}
+La \textbf{bissectrice} d'un angle est la demi-droite qui le partage en \textbf{deux angles égaux}.\par
+\textbf{Construction avec un compas :}
+\begin{enumerate}[itemsep=1pt]
+\item Pointe du compas au sommet : trace un arc qui coupe les deux côtés.
+\item De chaque point d'intersection, trace un arc (même ouverture) ; les deux arcs se croisent.
+\item Relie le sommet à ce point de croisement : c'est la bissectrice.
+\end{enumerate}
+On peut aussi plier le papier ou utiliser un rapporteur (on divise la mesure par 2).
+\end{aretenir}
+\begin{exemple}[Construction]
+Construis la bissectrice d'un angle de $70^\circ$.\begin{center}\begin{tikzpicture}[scale=0.8,every node/.style={font=\small}]\draw[thick] (0,0)--(3,0);\draw[thick] (0,0)--(70:3);\draw (0,0) arc (0:70:0);\node at (35:0.35){};\draw[gray] (1.5,0) arc (0:70:1.5);\ifenseignant\draw[reponse,thick] (0,0)--(35:3.2);\node[reponse] at (35:3.6){$35^\circ$};\fi\end{tikzpicture}\end{center}
+
+\rep{10pt}{Chaque moitié mesure $35^\circ$.}
+\end{exemple}
+\begin{exemple}[Calculer]
+La bissectrice d'un angle forme deux angles de $47^\circ$. Quelle est la mesure de l'angle ?
+\rep{25pt}{$94^\circ$}
+\end{exemple}
+\end{document}
