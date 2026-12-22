@@ -1,0 +1,19 @@
+\documentclass{mmebernatchez}
+\lecon{5.5}\titrelecon{Représenter des objets en 3D}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
+\begin{document}
+
+\begin{aretenir}
+On peut représenter un objet en 3D de plusieurs façons :
+\begin{itemize}[itemsep=1pt]
+\item des \textbf{vues} de face, de côté et de dessus (vues orthographiques) ;
+\item un \textbf{dessin isométrique} (sur papier à points triangulaires) qui montre trois faces à la fois ;
+\item un \textbf{développement} (patron) ;
+\item un \textbf{plan de construction} avec des cubes (le nombre dans chaque case de la vue de dessus indique la hauteur de la pile).
+\end{itemize}
+\end{aretenir}
+\begin{exemple}[Vues]
+Un objet est formé de cubes : 3 cubes en ligne, et un cube posé sur celui de gauche. Dessine la vue de face, de dessus et de côté (droite).\begin{center}\begin{tikzpicture}[scale=0.5,every node/.style={font=\small}]\draw (0,0) grid (3,1);\draw (0,1) rectangle (1,2);\node[below] at (1.5,0){face};\draw (4.5,0) grid (7.5,1);\node[below] at (6,0){dessus};\draw (9,0) rectangle (10,1);\draw (9,1) rectangle (10,2);\node[below] at (9.5,0){côté droit};\end{tikzpicture}\end{center}
+
+\rep{20pt}{Face : 3 carrés + 1 au-dessus à gauche. Dessus : 3 carrés. Côté : 2 carrés empilés.}
+\end{exemple}
+\end{document}
