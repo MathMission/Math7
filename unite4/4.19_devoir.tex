@@ -1,0 +1,25 @@
+\documentclass{mmebernatchez}
+\lecon{4.19}\titrelecon{Lire et modifier du code}\typedoc{Devoir}\credit{}
+\begin{document}
+
+\begin{question}Qu'affiche ce programme ? Fais une table de traçage.\begin{center}\fbox{\begin{minipage}{0.86\linewidth}\ttfamily\small points = 0\\
+for lancer in [4, 6, 2, 6, 5]:\\
+\hspace*{2em}if lancer == 6:\\
+\hspace*{4em}points = points + 10\\
+\hspace*{2em}else:\\
+\hspace*{4em}points = points + 1\\
+print(points)\end{minipage}}\end{center}
+\rep{25pt}{$1+10+1+10+1=23$}\end{question}
+
+\begin{question}Rends ce code plus efficace avec une boucle.\begin{center}\fbox{\begin{minipage}{0.86\linewidth}\ttfamily\small print(1 * 9)\\
+print(2 * 9)\\
+print(3 * 9)\\
+print(4 * 9)\\
+print(5 * 9)\end{minipage}}\end{center}
+\rep{25pt}{\texttt{for i in range(1, 6): print(i * 9)}}\end{question}
+
+\begin{question}Dans le programme de l'exemple, que se passe-t-il si on remplace \texttt{x = 3} par \texttt{x = 25} ? Et \texttt{x * 2} par \texttt{x + 5} (avec \texttt{x = 3}) ?\rep{30pt}{La boucle ne s'exécute pas : affiche 25. Avec $+5$ : 3, 8, 13, 18, 23 : affiche 23.}\end{question}
+
+\begin{question}Écris un programme qui simule 100 lancers d'un dé (\texttt{random.randint(1, 6)}) et compte les 6. Compare le résultat à la probabilité théorique.\rep{35pt}{Environ 17 fois ($\frac16$ de 100)}\end{question}
+
+\end{document}

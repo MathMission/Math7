@@ -1,0 +1,20 @@
+\documentclass{mmebernatchez}
+\lecon{4.18}\titrelecon{Les sous-programmes}\typedoc{Notes de cours}\credit{}
+\begin{document}
+
+\begin{aretenir}
+Un \textbf{sous-programme} (une \textbf{fonction}) est un bloc de code qui porte un nom et qu'on peut réutiliser. Il peut recevoir des valeurs (\textbf{paramètres}) et renvoyer un résultat.
+\[ \texttt{def aire\_cercle(r):} \quad \texttt{return 3.14159 * r * r} \]
+On l'appelle autant de fois qu'on veut : \texttt{aire\_cercle(5)}, \texttt{aire\_cercle(12)}.\par
+Les sous-programmes rendent le code plus \textbf{court}, plus \textbf{lisible} et plus facile à \textbf{corriger}.
+\end{aretenir}
+\begin{exemple}[Utiliser une fonction]
+Que fait ce programme ?\begin{center}\fbox{\begin{minipage}{0.86\linewidth}\ttfamily\small def prix\_avec\_taxe(prix):\\
+\hspace*{2em}return round(prix * 1.13, 2)\\
+\mbox{}\\
+for p in [10, 25, 49.99]:\\
+\hspace*{2em}print(prix\_avec\_taxe(p))\end{minipage}}\end{center}
+
+\rep{20pt}{Il affiche les prix avec la TVH : 11,3 ; 28,25 ; 56,49}
+\end{exemple}
+\end{document}

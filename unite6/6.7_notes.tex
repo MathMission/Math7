@@ -1,18 +1,19 @@
 \documentclass{mmebernatchez}
-\lecon{6.7}\titrelecon{Les dallages}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
+\lecon{6.7}\titrelecon{L'aire d'un cercle}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
 \begin{document}
 
 \begin{aretenir}
-Un \textbf{dallage} (ou pavage) recouvre une surface avec des figures, \textbf{sans espace ni chevauchement}. On le crée par translations, réflexions ou rotations.\par
-Des polygones réguliers peuvent former un dallage si leurs angles, autour d'un sommet, totalisent \textbf{$360^\circ$}.
-\begin{itemize}[itemsep=1pt]
-\item Triangles équilatéraux : $6\times60^\circ=360^\circ$ ✓ \quad Carrés : $4\times90^\circ$ ✓ \quad Hexagones : $3\times120^\circ$ ✓
-\item Pentagones réguliers : $108^\circ$ ne divise pas $360^\circ$ ✗
-\end{itemize}
-On peut aussi combiner plusieurs polygones : un octogone ($135^\circ$) et un carré : $135+135+90=360$ ✓.
+Si on découpe un cercle en secteurs et qu'on les réarrange, on obtient presque un \textbf{parallélogramme} de base $\frac C2=\pi r$ et de hauteur $r$. Donc :
+\[ A=\pi\times r\times r=\pi r^2 \]
+\begin{center}\begin{tikzpicture}[scale=0.55]\foreach \i in {0,...,7}{\draw[fill=bleu!20] (\i*0.9,0)--(\i*0.9+0.45,2)--(\i*0.9+0.9,0); \draw[fill=bleu!35] (\i*0.9+0.45,2)--(\i*0.9+0.9,0)--(\i*0.9+1.35,2)--cycle;}\node[below] at (3.8,0){$\pi r$};\node[left] at (0,1){$r$};\end{tikzpicture}\end{center}
+Attention : on utilise le \textbf{rayon}. Si on connaît le diamètre, on le divise d'abord par 2.
 \end{aretenir}
-\begin{exemple}[Vérifier]
-Les octogones réguliers seuls peuvent-ils former un dallage ?
-\rep{25pt}{$360\div135\approx2{,}67$, pas un entier : non. Avec des carrés : oui.}
+\begin{exemple}[Calculer]
+Trouve l'aire d'un cercle de rayon 4~cm, puis d'un cercle de diamètre 10~m.
+\rep{25pt}{$\pi(16)\approx50{,}3$ cm$^2$ ; $r=5$ : $\pi(25)\approx78{,}5$ m$^2$}
+\end{exemple}
+\begin{exemple}[Problème]
+Un arroseur arrose un cercle de 6~m de rayon. Quelle aire de pelouse arrose-t-il ?
+\rep{25pt}{$\pi(36)\approx113{,}1$ m$^2$}
 \end{exemple}
 \end{document}

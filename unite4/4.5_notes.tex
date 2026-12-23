@@ -1,23 +1,18 @@
 \documentclass{mmebernatchez}
-\lecon{4.5}\titrelecon{Les quadrilatères}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
+\lecon{4.5}\titrelecon{Représenter graphiquement une régularité}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
 \begin{document}
 
 \begin{aretenir}
-Un \textbf{quadrilatère} a 4 côtés. \textbf{La somme de ses angles est de $360^\circ$.}
-\begin{center}\renewcommand{\arraystretch}{1.2}\begin{tabular}{|l|l|}\hline\rowcolor{papier}Quadrilatère & Propriétés\\\hline
-trapèze & au moins une paire de côtés parallèles\\\hline
-parallélogramme & 2 paires de côtés parallèles ; côtés et angles opposés égaux\\\hline
-rectangle & parallélogramme avec 4 angles droits\\\hline
-losange & parallélogramme avec 4 côtés égaux\\\hline
-carré & rectangle et losange à la fois\\\hline
-cerf-volant & 2 paires de côtés adjacents égaux\\\hline\end{tabular}\end{center}
+On peut représenter une suite par un \textbf{graphique} : le \textbf{rang} sur l'axe horizontal et le \textbf{terme} sur l'axe vertical.\par
+\begin{itemize}[itemsep=1pt]
+\item Une suite \textbf{arithmétique} donne des points \textbf{alignés} (relation linéaire).
+\item Plus la différence est grande, plus la droite est inclinée.
+\item On ne relie pas les points si le rang ne peut être qu'un nombre naturel.
+\end{itemize}
 \end{aretenir}
-\begin{exemple}[Angle manquant]
-Un quadrilatère a des angles de $85^\circ$, $110^\circ$ et $72^\circ$. Trouve le quatrième.
-\rep{25pt}{$360-85-110-72=93^\circ$}
-\end{exemple}
-\begin{exemple}[Vrai ou faux]
-a) Tout carré est un rectangle. \quad b) Tout rectangle est un carré. \quad c) Tout losange est un parallélogramme.
-\rep{25pt}{a) vrai \quad b) faux \quad c) vrai}
+\begin{exemple}[Graphique]
+Représente la suite $3, 5, 7, 9, 11$.\begin{center}\begin{tikzpicture}\begin{axis}[mmeb,width=7cm,height=5cm,xmin=0,xmax=6,ymin=0,ymax=14,xtick distance=1,ytick distance=2,xlabel={Rang},ylabel={Terme},ticklabel style={font=\scriptsize},label style={font=\small}]\ifenseignant\addplot[only marks,mark=*,reponse] coordinates {(1,3)(2,5)(3,7)(4,9)(5,11)};\fi\end{axis}\end{tikzpicture}\end{center}
+
+\rep{15pt}{Les points sont alignés : la suite est arithmétique (différence 2).}
 \end{exemple}
 \end{document}

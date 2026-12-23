@@ -1,15 +1,20 @@
 \documentclass{mmebernatchez}
-\lecon{6.3}\titrelecon{Le plan cartésien}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
+\lecon{6.3}\titrelecon{L'aire totale}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
 \begin{document}
 
 \begin{aretenir}
-Le \textbf{plan cartésien} est formé d'un axe horizontal (axe des $x$) et d'un axe vertical (axe des $y$) qui se croisent à l'\textbf{origine} $(0,0)$.\par
-Un point est repéré par un \textbf{couple} $(x,y)$ : on avance de $x$ horizontalement, puis de $y$ verticalement.\par
-Les axes divisent le plan en 4 \textbf{quadrants}, numérotés dans le sens contraire des aiguilles d'une montre : I $(+,+)$, II $(-,+)$, III $(-,-)$, IV $(+,-)$.
+L'\textbf{aire totale} d'un prisme est la somme des aires de toutes ses faces. On peut utiliser son \textbf{développement} (le patron qui se plie pour former le solide).\par
+Prisme rectangulaire de longueur $L$, largeur $\ell$ et hauteur $h$ :
+\[ A_{\text{totale}}=2L\ell+2Lh+2\ell h \]
+Prisme triangulaire : 2 triangles identiques + 3 rectangles.
 \end{aretenir}
-\begin{exemple}[Lire des coordonnées]
-Donne les coordonnées des sommets du triangle et leur quadrant.\begin{center}\begin{tikzpicture}[scale=0.46,every node/.style={font=\small}]\draw[gray!40] (-6,-6) grid (6,6);\draw[->,thick] (-6.3,0)--(6.3,0) node[right]{$x$};\draw[->,thick] (0,-6.3)--(0,6.3) node[above]{$y$};\node[font=\tiny,below] at (-4,0){-4};\node[font=\tiny,left] at (0,-4){-4};\node[font=\tiny,below] at (-2,0){-2};\node[font=\tiny,left] at (0,-2){-2};\node[font=\tiny,below] at (2,0){2};\node[font=\tiny,left] at (0,2){2};\node[font=\tiny,below] at (4,0){4};\node[font=\tiny,left] at (0,4){4};\draw[very thick,bleu,fill=bleu!15] (2,1)--(5,4)--(-3,3)--cycle;\node[bleu,font=\scriptsize] at (2.35,1.35){$A$};\node[bleu,font=\scriptsize] at (5.35,4.35){$B$};\node[bleu,font=\scriptsize] at (-3.35,3.35){$C$};\end{tikzpicture}\end{center}
+\begin{exemple}[Prisme rectangulaire]
+Trouve l'aire totale d'une boîte de 10~cm sur 6~cm sur 4~cm.\begin{center}\begin{tikzpicture}[scale=0.35,every node/.style={font=\small}]\draw[thick] (0,0) rectangle (10,4);\draw[thick] (0,4)--(1.8,5.8)--(11.8,5.8)--(10,4);\draw[thick] (10,0)--(11.8,1.8)--(11.8,5.8);\draw[dashed] (0,0)--(1.8,1.8)--(1.8,5.8) (1.8,1.8)--(11.8,1.8);\node[below] at (5,0){10 cm};\node[left] at (0,2){4 cm};\node[below right] at (10.9,0.9){6 cm};\end{tikzpicture}\end{center}
 
-\rep{15pt}{$A(2,1)$ I ; $B(5,4)$ I ; $C(-3,3)$ II}
+\rep{15pt}{$2(60)+2(40)+2(24)=248$ cm$^2$}
+\end{exemple}
+\begin{exemple}[Prisme triangulaire]
+Un prisme a pour bases des triangles rectangles de côtés 3~cm, 4~cm et 5~cm. Sa longueur est de 10~cm. Trouve l'aire totale.
+\rep{25pt}{Bases : $2\times\frac{3\times4}2=12$ ; rectangles : $(3+4+5)\times10=120$ ; total : $132$ cm$^2$}
 \end{exemple}
 \end{document}

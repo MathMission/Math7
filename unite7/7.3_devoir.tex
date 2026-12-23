@@ -1,16 +1,20 @@
 \documentclass{mmebernatchez}
-\lecon{7.3}\titrelecon{Les variables}\typedoc{Devoir}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
+\lecon{7.3}\titrelecon{Organiser des données dans des tableaux et des graphiques}\typedoc{Devoir}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
 \begin{document}
 
-\begin{question}Écris une expression algébrique. \quad a) 9 de plus qu'un nombre \quad b) le triple d'un nombre \quad c) un nombre divisé par 6 \quad d) 10 de moins que le double d'un nombre \quad e) 4 fois la somme d'un nombre et de 1\rep{30pt}{a) $n+9$ \quad b) $3n$ \quad c) $\frac n6$ \quad d) $2n-10$ \quad e) $4(n+1)$}\end{question}
+\begin{question}Voici le nombre de buts marqués par match : 2, 0, 3, 1, 2, 2, 4, 1, 0, 2, 3, 1, 2, 1, 2. Fais un tableau de fréquences.\begin{center}\renewcommand{\arraystretch}{1.25}\begin{tabular}{|c|c|c|c|c|c|}\hline\rowcolor{papier}Buts & 0 & 1 & 2 & 3 & 4\\\hline
+Fréquence & \blanc{6mm}{2} & \blanc{6mm}{4} & \blanc{6mm}{6} & \blanc{6mm}{2} & \blanc{6mm}{1}\\\hline
+\end{tabular}\end{center}
+\end{question}
 
-\begin{question}Évalue pour $n=6$.\par\makebox[0.167\linewidth][l]{a) $n+8$}\makebox[0.167\linewidth][l]{b) $5n$}\makebox[0.167\linewidth][l]{c) $4n-7$}\makebox[0.167\linewidth][l]{d) $\frac{n}{3}+2$}\makebox[0.167\linewidth][l]{e) $n^2$}\makebox[0.167\linewidth][l]{f) $2(n-1)$}\par
-\rep{25pt}{a) $14$ \quad b) $30$ \quad c) $17$ \quad d) $4$ \quad e) $36$ \quad f) $10$}\end{question}
+\begin{question}Trace un diagramme à bandes des données de la question 1.\begin{center}\begin{tikzpicture}\begin{axis}[ybar,bar width=0.5,width=9cm,height=5cm,ymin=0,ymax=7,ytick distance=1,xmin=-0.6,xmax=4.6,xtick={0,1,2,3,4},xticklabels={{0},{1},{2},{3},{4}},ylabel={Nombre de matchs},xlabel={Buts},ticklabel style={font=\scriptsize},label style={font=\small},ymajorgrids,grid style={gray!30},axis lines*=left]\ifenseignant\addplot[fill=reponse!40,draw=reponse] coordinates {(0,2)(1,4)(2,6)(3,2)(4,1)};\fi\end{axis}\end{tikzpicture}\end{center}
+\rep{25pt}{}\end{question}
 
-\begin{question}Écris une expression pour le coût de $b$ billets à 12~\$ chacun, plus 5~\$ de frais. Évalue pour $b=4$.\rep{25pt}{$12b+5$ ; $53$ \$}\end{question}
+\begin{question}Le tableau montre les ventes de billets d'un concert.\begin{center}\renewcommand{\arraystretch}{1.25}\begin{tabular}{|c|c|c|c|c|c|}\hline\rowcolor{papier}Jour & Lun & Mar & Mer & Jeu & Ven\\\hline
+Billets & 45 & 60 & 30 & 75 & 90\\\hline
+\end{tabular}\end{center}
+a) Quel jour a-t-on vendu le plus de billets ? b) Combien de billets en tout ? c) Quelle échelle choisirais-tu pour l'axe vertical ?\rep{25pt}{a) vendredi \quad b) 300 \quad c) de 0 à 100, par bonds de 10 ou 20}\end{question}
 
-\begin{question}Une boîte contient $c$ crayons. Écris une expression pour : a) 3 boîtes \quad b) une boîte dont on a retiré 4 crayons \quad c) le contenu d'une boîte partagé entre 2 élèves\rep{25pt}{a) $3c$ \quad b) $c-4$ \quad c) $\frac c2$}\end{question}
-
-\begin{question}Écris une phrase pour chaque expression. \quad a) $x+12$ \quad b) $8y$ \quad c) $2m-5$\rep{25pt}{a) 12 de plus qu'un nombre \quad b) 8 fois un nombre \quad c) 5 de moins que le double d'un nombre}\end{question}
+\begin{question}Dans quelle situation utiliserais-tu un diagramme à bandes doubles ? Donne un exemple.\rep{25pt}{Pour comparer deux groupes, par exemple les sports préférés des filles et des garçons.}\end{question}
 
 \end{document}

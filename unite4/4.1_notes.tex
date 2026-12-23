@@ -1,21 +1,19 @@
 \documentclass{mmebernatchez}
-\lecon{4.1}\titrelecon{Points, droites et angles}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
+\lecon{4.1}\titrelecon{Les régularités dans les suites}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
 \begin{document}
 
 \begin{aretenir}
-\textbf{Point} $A$ ; \textbf{droite} $AB$ (infinie dans les deux sens) ; \textbf{demi-droite} $AB$ (part de $A$) ; \textbf{segment} $AB$ (de $A$ à $B$).\par
-Des droites \textbf{parallèles} ne se croisent jamais ($\parallel$) ; des droites \textbf{perpendiculaires} se croisent à angle droit ($\perp$).\par
-Un \textbf{angle} est formé de deux demi-droites qui partent d'un même point, le \textbf{sommet}. On le mesure en degrés avec un rapporteur.
-\begin{center}\renewcommand{\arraystretch}{1.2}\begin{tabular}{|c|c|c|c|c|}\hline\rowcolor{papier} aigu & droit & obtus & plat & rentrant\\\hline $0^\circ<a<90^\circ$ & $90^\circ$ & $90^\circ<a<180^\circ$ & $180^\circ$ & $180^\circ<a<360^\circ$\\\hline\end{tabular}\end{center}
-Angles \textbf{complémentaires} : somme de $90^\circ$. \quad Angles \textbf{supplémentaires} : somme de $180^\circ$.
+Une \textbf{suite} est une liste ordonnée de nombres ou de figures appelés \textbf{termes}. Chaque terme a un \textbf{rang} (1\textsuperscript{er}, 2\textsuperscript{e}, \ldots).\par
+Dans une suite \textbf{arithmétique} (linéaire), on ajoute ou on soustrait toujours le même nombre : la \textbf{différence}. \quad $3, 7, 11, 15, \ldots$ (on ajoute 4)\par
+Pour décrire une régularité, on donne le \textbf{premier terme} et la \textbf{règle} pour passer au suivant.
 \end{aretenir}
-\begin{exemple}[Classer et calculer]
-a) Classe un angle de $135^\circ$, de $47^\circ$ et de $210^\circ$. \quad b) Trouve le complément de $32^\circ$ et le supplément de $115^\circ$.
-\rep{25pt}{a) obtus, aigu, rentrant \quad b) $58^\circ$ ; $65^\circ$}
+\begin{exemple}[Prolonger]
+Trouve la règle et les trois termes suivants. \quad a) $5, 8, 11, 14, \ldots$ \quad b) $40, 34, 28, 22, \ldots$ \quad c) $2, 6, 18, 54, \ldots$
+\rep{25pt}{a) $+3$ : 17, 20, 23 \quad b) $-6$ : 16, 10, 4 \quad c) $\times3$ : 162, 486, 1458}
 \end{exemple}
-\begin{exemple}[Angles sur une droite]
-Deux angles adjacents forment un angle plat. L'un mesure $3x$ et l'autre $x$. Trouve chaque angle.\begin{center}\begin{tikzpicture}[scale=1,every node/.style={font=\small}]\draw[thick,<->] (-2.5,0)--(2.5,0);\draw[thick,->] (0,0)--(135:2);\node at (60:0.8){$3x$};\node at (160:0.9){$x$};\end{tikzpicture}\end{center}
-
-\rep{20pt}{$4x=180^\circ$, $x=45^\circ$ ; les angles mesurent $135^\circ$ et $45^\circ$.}
+\begin{exemple}[Suite de figures]
+Chaque figure est formée de carrés.\begin{center}\begin{tikzpicture}[scale=0.9,every node/.style={font=\small}]\draw[fill=bleu!25] (0,0) rectangle ++(0.4,0.4);\draw[fill=bleu!25] (0.4,0) rectangle ++(0.4,0.4);\node[below] at (0.4,-0.1){Figure 1};\draw[fill=bleu!25] (1.6,0) rectangle ++(0.4,0.4);\draw[fill=bleu!25] (1.6,0.4) rectangle ++(0.4,0.4);\draw[fill=bleu!25] (2,0) rectangle ++(0.4,0.4);\node[below] at (2,-0.1){Figure 2};\draw[fill=bleu!25] (3.2,0) rectangle ++(0.4,0.4);\draw[fill=bleu!25] (3.2,0.4) rectangle ++(0.4,0.4);\draw[fill=bleu!25] (3.2,0.8) rectangle ++(0.4,0.4);\draw[fill=bleu!25] (3.6,0) rectangle ++(0.4,0.4);\node[below] at (3.6,-0.1){Figure 3};\end{tikzpicture}\end{center}
+Combien de carrés dans la figure 4 ? la figure 10 ?
+\rep{25pt}{Figure 1 : 3 carrés, figure 2 : 4, figure 3 : 5. On ajoute 1 : figure 4 : 6 ; figure 10 : 12.}
 \end{exemple}
 \end{document}

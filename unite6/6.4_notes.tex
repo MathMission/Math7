@@ -1,15 +1,18 @@
 \documentclass{mmebernatchez}
-\lecon{6.4}\titrelecon{Les translations}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
+\lecon{6.4}\titrelecon{Le volume et la capacité des prismes}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
 \begin{document}
 
 \begin{aretenir}
-Une \textbf{translation} fait \textbf{glisser} une figure sans la tourner ni la retourner. L'image est \textbf{congruente} à la figure de départ et a la même orientation.\par
-On la décrit par un déplacement horizontal et vertical : $(x,y)\rightarrow(x+a,\,y+b)$. Par exemple, « 3 vers la droite et 2 vers le bas » : $(x,y)\rightarrow(x+3,\,y-2)$.\par
-L'image du point $A$ se note $A'$ (« $A$ prime »).
+Le \textbf{volume} est l'espace occupé par un solide (en cm$^3$, m$^3$). La \textbf{capacité} est la quantité qu'il peut contenir (en mL, L).\par
+\textbf{Volume d'un prisme :} $V=A_{\text{base}}\times h$ \quad Prisme rectangulaire : $V=L\times\ell\times h$.\par
+$1\text{ cm}^3=1\text{ mL}$ \qquad $1000\text{ cm}^3=1\text{ L}$ \qquad $1\text{ m}^3=1000\text{ L}$
 \end{aretenir}
-\begin{exemple}[Translation]
-Effectue la translation $(x,y)\rightarrow(x-5,\,y+2)$ du triangle $A(1,1)$, $B(4,1)$, $C(1,3)$.\begin{center}\begin{tikzpicture}[scale=0.46,every node/.style={font=\small}]\draw[gray!40] (-6,-6) grid (6,6);\draw[->,thick] (-6.3,0)--(6.3,0) node[right]{$x$};\draw[->,thick] (0,-6.3)--(0,6.3) node[above]{$y$};\node[font=\tiny,below] at (-4,0){-4};\node[font=\tiny,left] at (0,-4){-4};\node[font=\tiny,below] at (-2,0){-2};\node[font=\tiny,left] at (0,-2){-2};\node[font=\tiny,below] at (2,0){2};\node[font=\tiny,left] at (0,2){2};\node[font=\tiny,below] at (4,0){4};\node[font=\tiny,left] at (0,4){4};\draw[very thick,bleu,fill=bleu!15] (1,1)--(4,1)--(1,3)--cycle;\node[bleu,font=\scriptsize] at (1.35,1.35){$A$};\node[bleu,font=\scriptsize] at (4.35,1.35){$B$};\node[bleu,font=\scriptsize] at (1.35,3.35){$C$};\ifenseignant \draw[very thick,reponse,fill=reponse!15] (-4,3)--(-1,3)--(-4,5)--cycle;\node[reponse,font=\scriptsize] at (-4.35,3.35){$A'$};\node[reponse,font=\scriptsize] at (-1.35,3.35){$B'$};\node[reponse,font=\scriptsize] at (-4.35,5.35){$C'$};\fi \end{tikzpicture}\end{center}
-
-\rep{15pt}{$A'(-4,3)$, $B'(-1,3)$, $C'(-4,5)$}
+\begin{exemple}[Volume et capacité]
+Un aquarium mesure 60~cm sur 30~cm sur 40~cm. Trouve son volume et sa capacité en litres.
+\rep{25pt}{$V=72\,000$ cm$^3$ ; capacité $72$ L}
+\end{exemple}
+\begin{exemple}[Prisme triangulaire]
+Un prisme triangulaire a une base triangulaire de base 6~cm et de hauteur 4~cm. Sa longueur est de 15~cm. Trouve son volume.
+\rep{25pt}{$A_{\text{base}}=12$ cm$^2$ ; $V=12\times15=180$ cm$^3$}
 \end{exemple}
 \end{document}

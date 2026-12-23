@@ -1,24 +1,19 @@
 \documentclass{mmebernatchez}
-\lecon{4.3}\titrelecon{Les bissectrices d'angles}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
+\lecon{4.3}\titrelecon{Les variables}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
 \begin{document}
 
 \begin{aretenir}
-La \textbf{bissectrice} d'un angle est la demi-droite qui le partage en \textbf{deux angles égaux}.\par
-\textbf{Construction avec un compas :}
-\begin{enumerate}[itemsep=1pt]
-\item Pointe du compas au sommet : trace un arc qui coupe les deux côtés.
-\item De chaque point d'intersection, trace un arc (même ouverture) ; les deux arcs se croisent.
-\item Relie le sommet à ce point de croisement : c'est la bissectrice.
-\end{enumerate}
-On peut aussi plier le papier ou utiliser un rapporteur (on divise la mesure par 2).
+Une \textbf{variable} est une lettre qui représente une quantité qui peut changer ou qui est inconnue.\par
+Une \textbf{expression algébrique} contient des nombres, des variables et des opérations : $3n+2$, $5x$, $\frac a4-1$.\par
+On \textbf{évalue} une expression en remplaçant la variable par un nombre : si $n=4$, $3n+2=3(4)+2=14$.\par
+\textbf{Traduire} : « 5 de plus qu'un nombre » : $n+5$ ; « le double d'un nombre, moins 3 » : $2n-3$ ; « le tiers d'un nombre » : $\frac n3$.
 \end{aretenir}
-\begin{exemple}[Construction]
-Construis la bissectrice d'un angle de $70^\circ$.\begin{center}\begin{tikzpicture}[scale=0.8,every node/.style={font=\small}]\draw[thick] (0,0)--(3,0);\draw[thick] (0,0)--(70:3);\draw (0,0) arc (0:70:0);\node at (35:0.35){};\draw[gray] (1.5,0) arc (0:70:1.5);\ifenseignant\draw[reponse,thick] (0,0)--(35:3.2);\node[reponse] at (35:3.6){$35^\circ$};\fi\end{tikzpicture}\end{center}
-
-\rep{10pt}{Chaque moitié mesure $35^\circ$.}
+\begin{exemple}[Traduire]
+a) 7 de moins qu'un nombre \quad b) le produit de 4 et d'un nombre, plus 1 \quad c) la moitié d'un nombre
+\rep{25pt}{a) $n-7$ \quad b) $4n+1$ \quad c) $\frac n2$}
 \end{exemple}
-\begin{exemple}[Calculer]
-La bissectrice d'un angle forme deux angles de $47^\circ$. Quelle est la mesure de l'angle ?
-\rep{25pt}{$94^\circ$}
+\begin{exemple}[Évaluer]
+Évalue $2x+3y$ pour $x=5$ et $y=-2$.
+\rep{25pt}{$10+(-6)=4$}
 \end{exemple}
 \end{document}

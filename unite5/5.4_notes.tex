@@ -1,18 +1,24 @@
 \documentclass{mmebernatchez}
-\lecon{5.4}\titrelecon{Le volume et la capacité des prismes}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
+\lecon{5.4}\titrelecon{Les médiatrices}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
 \begin{document}
 
 \begin{aretenir}
-Le \textbf{volume} est l'espace occupé par un solide (en cm$^3$, m$^3$). La \textbf{capacité} est la quantité qu'il peut contenir (en mL, L).\par
-\textbf{Volume d'un prisme :} $V=A_{\text{base}}\times h$ \quad Prisme rectangulaire : $V=L\times\ell\times h$.\par
-$1\text{ cm}^3=1\text{ mL}$ \qquad $1000\text{ cm}^3=1\text{ L}$ \qquad $1\text{ m}^3=1000\text{ L}$
+La \textbf{médiatrice} d'un segment est la droite \textbf{perpendiculaire} au segment qui passe par son \textbf{milieu}.\par
+\textbf{Construction avec un compas :}
+\begin{enumerate}[itemsep=1pt]
+\item Ouvre le compas à plus de la moitié du segment.
+\item Trace un arc de chaque côté du segment, à partir de chaque extrémité.
+\item Relie les deux points où les arcs se croisent.
+\end{enumerate}
+Tout point de la médiatrice est \textbf{à la même distance} des deux extrémités du segment.
 \end{aretenir}
-\begin{exemple}[Volume et capacité]
-Un aquarium mesure 60~cm sur 30~cm sur 40~cm. Trouve son volume et sa capacité en litres.
-\rep{25pt}{$V=72\,000$ cm$^3$ ; capacité $72$ L}
+\begin{exemple}[Construction]
+Construis la médiatrice du segment $AB$ de 6~cm.\begin{center}\begin{tikzpicture}[scale=0.6,every node/.style={font=\small}]\draw[thick] (0,0) node[left]{$A$}--(6,0) node[right]{$B$};\fill (0,0) circle (2pt) (6,0) circle (2pt);\ifenseignant\draw[gray] (0,0)++(50:4) arc (50:-50:4);\draw[gray] (6,0)++(130:4) arc (130:230:4);\draw[reponse,thick] (3,-3.2)--(3,3.2);\node[reponse,below right] at (3,0){$M$};\fi\end{tikzpicture}\end{center}
+
+\rep{10pt}{$M$ est le milieu : $AM=MB=3$ cm.}
 \end{exemple}
-\begin{exemple}[Prisme triangulaire]
-Un prisme triangulaire a une base triangulaire de base 6~cm et de hauteur 4~cm. Sa longueur est de 15~cm. Trouve son volume.
-\rep{25pt}{$A_{\text{base}}=12$ cm$^2$ ; $V=12\times15=180$ cm$^3$}
+\begin{exemple}[Problème]
+Deux villages $A$ et $B$ veulent construire un puits à égale distance des deux. Où peut-on le placer ?
+\rep{25pt}{N'importe où sur la médiatrice du segment $AB$.}
 \end{exemple}
 \end{document}

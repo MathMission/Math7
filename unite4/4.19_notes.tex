@@ -1,0 +1,19 @@
+\documentclass{mmebernatchez}
+\lecon{4.19}\titrelecon{Lire et modifier du code}\typedoc{Notes de cours}\credit{}
+\begin{document}
+
+\begin{aretenir}
+Pour \textbf{lire} un programme, on suit les instructions une à une et on note la valeur des variables (une \textbf{table de traçage}).\par
+Pour \textbf{modifier} un programme, on change une valeur, une condition ou une boucle, puis on prédit et on vérifie le nouveau résultat.\par
+Un code est plus \textbf{efficace} s'il donne le même résultat avec moins d'instructions ou moins d'étapes (par exemple une boucle au lieu de lignes répétées).\par
+\textbf{Structures de contrôle} : boucles (\texttt{for}, \texttt{while}) et conditions (\texttt{if}\ldots\texttt{else}).
+\end{aretenir}
+\begin{exemple}[Table de traçage]
+Trace le programme et donne ce qu'il affiche.\begin{center}\fbox{\begin{minipage}{0.86\linewidth}\ttfamily\small x = 3\\
+while x < 20:\\
+\hspace*{2em}x = x * 2\\
+print(x)\end{minipage}}\end{center}
+
+\rep{15pt}{$x$ : 3, 6, 12, 24 ; affiche 24}
+\end{exemple}
+\end{document}

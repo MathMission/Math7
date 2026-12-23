@@ -1,0 +1,14 @@
+\documentclass{mmebernatchez}
+\lecon{6.9}\titrelecon{L'aire totale d'un cylindre}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
+\begin{document}
+
+\begin{aretenir}
+Le \textbf{développement} d'un cylindre est formé de \textbf{deux cercles} et d'un \textbf{rectangle}. La longueur du rectangle est la \textbf{circonférence} de la base ; sa largeur est la hauteur.
+\begin{center}\begin{tikzpicture}[scale=0.5]\draw[thick] (0,0) rectangle (6.28,3);\draw[thick] (3.14,4) circle (1);\draw[thick] (3.14,-1) circle (1);\node at (3.14,1.5){$2\pi r\times h$};\node[right] at (6.28,1.5){$h$};\node[below] at (5,0){$C=2\pi r$};\end{tikzpicture}\end{center}
+\[ A_{\text{totale}}=2\times\pi r^2+2\pi r\times h \]
+\end{aretenir}
+\begin{exemple}[Calculer]
+Trouve l'aire totale d'un cylindre de rayon 3~cm et de hauteur 8~cm.
+\rep{25pt}{Cercles : $2\pi(9)\approx56{,}5$ ; rectangle : $2\pi(3)(8)\approx150{,}8$ ; total $\approx207{,}3$ cm$^2$}
+\end{exemple}
+\end{document}

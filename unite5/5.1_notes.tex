@@ -1,17 +1,21 @@
 \documentclass{mmebernatchez}
-\lecon{5.1}\titrelecon{L'aire des parallélogrammes, des triangles et des trapèzes}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
+\lecon{5.1}\titrelecon{Points, droites et angles}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
 \begin{document}
 
 \begin{aretenir}
-\begin{center}\renewcommand{\arraystretch}{1.5}\begin{tabular}{|c|c|c|}\hline\rowcolor{papier} Parallélogramme & Triangle & Trapèze\\\hline $A=b\times h$ & $A=\dfrac{b\times h}{2}$ & $A=\dfrac{(B+b)\times h}{2}$\\\hline\end{tabular}\end{center}
-La \textbf{hauteur} $h$ est toujours \textbf{perpendiculaire} à la base. Un parallélogramme peut être découpé et réarrangé en rectangle ; un triangle est la moitié d'un parallélogramme ; deux trapèzes identiques forment un parallélogramme.
+\textbf{Point} $A$ ; \textbf{droite} $AB$ (infinie dans les deux sens) ; \textbf{demi-droite} $AB$ (part de $A$) ; \textbf{segment} $AB$ (de $A$ à $B$).\par
+Des droites \textbf{parallèles} ne se croisent jamais ($\parallel$) ; des droites \textbf{perpendiculaires} se croisent à angle droit ($\perp$).\par
+Un \textbf{angle} est formé de deux demi-droites qui partent d'un même point, le \textbf{sommet}. On le mesure en degrés avec un rapporteur.
+\begin{center}\renewcommand{\arraystretch}{1.2}\begin{tabular}{|c|c|c|c|c|}\hline\rowcolor{papier} aigu & droit & obtus & plat & rentrant\\\hline $0^\circ<a<90^\circ$ & $90^\circ$ & $90^\circ<a<180^\circ$ & $180^\circ$ & $180^\circ<a<360^\circ$\\\hline\end{tabular}\end{center}
+Angles \textbf{complémentaires} : somme de $90^\circ$. \quad Angles \textbf{supplémentaires} : somme de $180^\circ$.
 \end{aretenir}
-\begin{exemple}[Calculer des aires]
-a) Parallélogramme : $b=9$~cm, $h=4$~cm. \quad b) Triangle : $b=12$~m, $h=7$~m. \quad c) Trapèze : $B=10$~cm, $b=6$~cm, $h=5$~cm.
-\rep{25pt}{a) $36$ cm$^2$ \quad b) $42$ m$^2$ \quad c) $\frac{16\times5}{2}=40$ cm$^2$}
+\begin{exemple}[Classer et calculer]
+a) Classe un angle de $135^\circ$, de $47^\circ$ et de $210^\circ$. \quad b) Trouve le complément de $32^\circ$ et le supplément de $115^\circ$.
+\rep{25pt}{a) obtus, aigu, rentrant \quad b) $58^\circ$ ; $65^\circ$}
 \end{exemple}
-\begin{exemple}[Trouver une dimension]
-Un triangle a une aire de 30~cm$^2$ et une base de 12~cm. Quelle est sa hauteur ?
-\rep{25pt}{$30=\frac{12h}2$, donc $h=5$ cm}
+\begin{exemple}[Angles sur une droite]
+Deux angles adjacents forment un angle plat. L'un mesure $3x$ et l'autre $x$. Trouve chaque angle.\begin{center}\begin{tikzpicture}[scale=1,every node/.style={font=\small}]\draw[thick,<->] (-2.5,0)--(2.5,0);\draw[thick,->] (0,0)--(135:2);\node at (60:0.8){$3x$};\node at (160:0.9){$x$};\end{tikzpicture}\end{center}
+
+\rep{20pt}{$4x=180^\circ$, $x=45^\circ$ ; les angles mesurent $135^\circ$ et $45^\circ$.}
 \end{exemple}
 \end{document}

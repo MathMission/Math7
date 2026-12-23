@@ -1,0 +1,23 @@
+\documentclass{mmebernatchez}
+\lecon{4.17}\titrelecon{Les boucles et les compteurs}\typedoc{Notes de cours}\credit{}
+\begin{document}
+
+\begin{aretenir}
+Un \textbf{programme} est une suite d'instructions exécutées dans l'ordre. Une \textbf{boucle} répète des instructions.\par
+\textbf{Boucle avec compteur défini} (on sait combien de fois) : en Python, \texttt{for i in range(5):} répète 5 fois, avec \texttt{i} qui vaut 0, 1, 2, 3, 4.\par
+Une \textbf{variable} garde une valeur qui peut changer : \texttt{total = total + i}.\par
+Une boucle rend le code plus \textbf{efficace} : au lieu d'écrire 100 lignes, on en écrit 2.
+\end{aretenir}
+\begin{exemple}[Lire un programme]
+Que fait ce programme ?\begin{center}\fbox{\begin{minipage}{0.86\linewidth}\ttfamily\small total = 0\\
+for i in range(1, 11):\\
+\hspace*{2em}total = total + i\\
+print(total)\end{minipage}}\end{center}
+
+\rep{15pt}{Il additionne les nombres de 1 à 10 et affiche 55.}
+\end{exemple}
+\begin{exemple}[Suite]
+Écris un programme qui affiche les 8 premiers termes de la suite $5, 8, 11, \ldots$
+\rep{25pt}{\texttt{terme = 5} ; \texttt{for i in range(8):} \texttt{print(terme)} ; \texttt{terme = terme + 3}}
+\end{exemple}
+\end{document}

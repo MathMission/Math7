@@ -1,18 +1,22 @@
 \documentclass{mmebernatchez}
-\lecon{6.2}\titrelecon{Les triangles congruents}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
+\lecon{6.2}\titrelecon{L'aire des figures composées}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
 \begin{document}
 
 \begin{aretenir}
-Pour savoir si deux triangles sont congruents, il n'est pas nécessaire de vérifier les 6 mesures. Il suffit d'une des conditions suivantes :
+Une \textbf{figure composée} est formée de plusieurs figures simples.\par
+Pour trouver son aire :
 \begin{itemize}[itemsep=1pt]
-\item \textbf{CCC} : les trois côtés sont égaux ;
-\item \textbf{CAC} : deux côtés et l'angle \textbf{compris entre eux} sont égaux ;
-\item \textbf{ACA} : deux angles et le côté \textbf{compris entre eux} sont égaux.
+\item on la \textbf{découpe} en figures simples et on \textbf{additionne} leurs aires ;
+\item ou on calcule l'aire d'une grande figure et on \textbf{soustrait} les parties manquantes.
 \end{itemize}
-Attention : trois angles égaux (AAA) ne suffisent pas : les triangles peuvent être de tailles différentes.
 \end{aretenir}
-\begin{exemple}[Quelle condition ?]
-a) $AB=DE$, $BC=EF$, $AC=DF$ \quad b) $AB=DE$, $\angle B=\angle E$, $BC=EF$ \quad c) $\angle A=\angle D$, $AB=DE$, $\angle B=\angle E$
-\rep{25pt}{a) CCC \quad b) CAC \quad c) ACA}
+\begin{exemple}[Additionner]
+Trouve l'aire de la figure (rectangle de 8~cm sur 5~cm surmonté d'un triangle de hauteur 3~cm).\begin{center}\begin{tikzpicture}[scale=0.4,every node/.style={font=\small}]\draw[thick] (0,0) rectangle (8,5);\draw[thick] (0,5)--(4,8)--(8,5);\draw[dashed] (4,5)--(4,8) node[midway,right]{3 cm};\node[below] at (4,0){8 cm};\node[left] at (0,2.5){5 cm};\end{tikzpicture}\end{center}
+
+\rep{15pt}{$8\times5+\frac{8\times3}2=40+12=52$ cm$^2$}
+\end{exemple}
+\begin{exemple}[Soustraire]
+Un mur de 5~m sur 3~m a une fenêtre de 1,5~m sur 1,2~m. Quelle aire faut-il peindre ?
+\rep{25pt}{$15-1{,}8=13{,}2$ m$^2$}
 \end{exemple}
 \end{document}

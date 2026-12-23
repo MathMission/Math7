@@ -1,24 +1,23 @@
 \documentclass{mmebernatchez}
-\lecon{4.4}\titrelecon{Les médiatrices}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
+\lecon{4.4}\titrelecon{Reconnaître différentes régularités}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
 \begin{document}
 
 \begin{aretenir}
-La \textbf{médiatrice} d'un segment est la droite \textbf{perpendiculaire} au segment qui passe par son \textbf{milieu}.\par
-\textbf{Construction avec un compas :}
-\begin{enumerate}[itemsep=1pt]
-\item Ouvre le compas à plus de la moitié du segment.
-\item Trace un arc de chaque côté du segment, à partir de chaque extrémité.
-\item Relie les deux points où les arcs se croisent.
-\end{enumerate}
-Tout point de la médiatrice est \textbf{à la même distance} des deux extrémités du segment.
+\begin{itemize}[itemsep=1pt]
+\item \textbf{Suite répétitive} : un motif se répète. \quad A, B, B, A, B, B, \ldots
+\item \textbf{Suite croissante} : les termes augmentent. \quad $2, 5, 8, 11, \ldots$
+\item \textbf{Suite décroissante} : les termes diminuent. \quad $30, 25, 20, \ldots$
+\item \textbf{Suite arithmétique} (linéaire) : on ajoute toujours le même nombre.
+\item \textbf{Suite géométrique} : on multiplie toujours par le même nombre. \quad $3, 6, 12, 24, \ldots$
+\item Autres : $1, 4, 9, 16, \ldots$ (carrés) ; $1, 1, 2, 3, 5, 8, \ldots$ (Fibonacci : chaque terme est la somme des deux précédents).
+\end{itemize}
 \end{aretenir}
-\begin{exemple}[Construction]
-Construis la médiatrice du segment $AB$ de 6~cm.\begin{center}\begin{tikzpicture}[scale=0.6,every node/.style={font=\small}]\draw[thick] (0,0) node[left]{$A$}--(6,0) node[right]{$B$};\fill (0,0) circle (2pt) (6,0) circle (2pt);\ifenseignant\draw[gray] (0,0)++(50:4) arc (50:-50:4);\draw[gray] (6,0)++(130:4) arc (130:230:4);\draw[reponse,thick] (3,-3.2)--(3,3.2);\node[reponse,below right] at (3,0){$M$};\fi\end{tikzpicture}\end{center}
-
-\rep{10pt}{$M$ est le milieu : $AM=MB=3$ cm.}
+\begin{exemple}[Classer]
+Décris chaque suite et donne le terme suivant. \quad a) $2, 4, 8, 16$ \quad b) $1, 4, 9, 16$ \quad c) $\triangle, \square, \square, \triangle, \square, \square$ \quad d) $1, 1, 2, 3, 5$
+\rep{25pt}{a) géométrique ($\times2$) : 32 \quad b) carrés : 25 \quad c) répétitive : $\triangle$ \quad d) Fibonacci : 8}
 \end{exemple}
-\begin{exemple}[Problème]
-Deux villages $A$ et $B$ veulent construire un puits à égale distance des deux. Où peut-on le placer ?
-\rep{25pt}{N'importe où sur la médiatrice du segment $AB$.}
+\begin{exemple}[Motif répétitif]
+Dans le motif rouge, bleu, bleu, vert, rouge, bleu, bleu, vert\ldots, de quelle couleur est le 50\textsuperscript{e} élément ?
+\rep{25pt}{Le motif a 4 éléments ; $50=12\times4+2$ : le 2\textsuperscript{e} élément, bleu.}
 \end{exemple}
 \end{document}

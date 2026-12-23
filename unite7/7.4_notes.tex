@@ -1,23 +1,21 @@
 \documentclass{mmebernatchez}
-\lecon{7.4}\titrelecon{Reconnaître différentes régularités}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
+\lecon{7.4}\titrelecon{Les diagrammes circulaires et le choix d'un graphique}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
 \begin{document}
 
 \begin{aretenir}
+Un \textbf{diagramme circulaire} montre comment un \textbf{tout} est partagé : chaque secteur représente un pourcentage du total.\par
+\textbf{Angle du secteur} $=$ pourcentage $\times360^\circ$. \quad 25\,\% $\rightarrow0{,}25\times360^\circ=90^\circ$.\par
+\textbf{Choisir un graphique :}
 \begin{itemize}[itemsep=1pt]
-\item \textbf{Suite répétitive} : un motif se répète. \quad A, B, B, A, B, B, \ldots
-\item \textbf{Suite croissante} : les termes augmentent. \quad $2, 5, 8, 11, \ldots$
-\item \textbf{Suite décroissante} : les termes diminuent. \quad $30, 25, 20, \ldots$
-\item \textbf{Suite arithmétique} (linéaire) : on ajoute toujours le même nombre.
-\item \textbf{Suite géométrique} : on multiplie toujours par le même nombre. \quad $3, 6, 12, 24, \ldots$
-\item Autres : $1, 4, 9, 16, \ldots$ (carrés) ; $1, 1, 2, 3, 5, 8, \ldots$ (Fibonacci : chaque terme est la somme des deux précédents).
+\item diagramme à bandes : comparer des catégories ;
+\item diagramme circulaire : montrer les parties d'un tout ;
+\item diagramme à ligne brisée : montrer un changement dans le temps ;
+\item diagramme à points (pictogramme) : petites quantités de données.
 \end{itemize}
 \end{aretenir}
-\begin{exemple}[Classer]
-Décris chaque suite et donne le terme suivant. \quad a) $2, 4, 8, 16$ \quad b) $1, 4, 9, 16$ \quad c) $\triangle, \square, \square, \triangle, \square, \square$ \quad d) $1, 1, 2, 3, 5$
-\rep{25pt}{a) géométrique ($\times2$) : 32 \quad b) carrés : 25 \quad c) répétitive : $\triangle$ \quad d) Fibonacci : 8}
-\end{exemple}
-\begin{exemple}[Motif répétitif]
-Dans le motif rouge, bleu, bleu, vert, rouge, bleu, bleu, vert\ldots, de quelle couleur est le 50\textsuperscript{e} élément ?
-\rep{25pt}{Le motif a 4 éléments ; $50=12\times4+2$ : le 2\textsuperscript{e} élément, bleu.}
+\begin{exemple}[Construire]
+Le budget de Léa : épargne 40\,\%, loisirs 30\,\%, vêtements 20\,\%, cadeaux 10\,\%. Calcule les angles.\begin{center}\begin{tikzpicture}[every node/.style={font=\scriptsize}]\fill[bleu!45,draw=white,thick] (0,0)--(90:1.6) arc (90:-54:1.6)--cycle;\node at (18:0.992){Épargne};\fill[reponse!35,draw=white,thick] (0,0)--(-54:1.6) arc (-54:-162:1.6)--cycle;\node at (-108:0.992){Loisirs};\fill[green!40,draw=white,thick] (0,0)--(-162:1.6) arc (-162:-234:1.6)--cycle;\node at (-198:0.992){Vêtements};\fill[orange!45,draw=white,thick] (0,0)--(-234:1.6) arc (-234:-270:1.6)--cycle;\node at (-252:0.992){Cadeaux};\end{tikzpicture}\end{center}
+
+\rep{10pt}{$144^\circ$, $108^\circ$, $72^\circ$, $36^\circ$}
 \end{exemple}
 \end{document}

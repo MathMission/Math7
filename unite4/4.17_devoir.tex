@@ -1,0 +1,21 @@
+\documentclass{mmebernatchez}
+\lecon{4.17}\titrelecon{Les boucles et les compteurs}\typedoc{Devoir}\credit{}
+\begin{document}
+
+\begin{question}Qu'affiche ce programme ?\begin{center}\fbox{\begin{minipage}{0.86\linewidth}\ttfamily\small for i in range(4):\\
+\hspace*{2em}print(i * 5)\end{minipage}}\end{center}
+\rep{25pt}{0, 5, 10, 15}\end{question}
+
+\begin{question}Qu'affiche ce programme ?\begin{center}\fbox{\begin{minipage}{0.86\linewidth}\ttfamily\small n = 1\\
+for i in range(6):\\
+\hspace*{2em}n = n * 2\\
+print(n)\end{minipage}}\end{center}
+\rep{25pt}{$2^6=64$}\end{question}
+
+\begin{question}Écris un programme qui affiche les multiples de 7 de 7 à 70.\rep{25pt}{\texttt{for i in range(1, 11): print(7 * i)}}\end{question}
+
+\begin{question}Écris un programme qui calcule l'épargne de Léo : il a 20~\$ et ajoute 15~\$ par semaine pendant 12 semaines. Qu'affiche-t-il à la fin ?\rep{30pt}{\texttt{argent = 20} ; boucle de 12 tours : \texttt{argent = argent + 15} ; affiche 200}\end{question}
+
+\begin{question}Modifie le programme de l'exemple 1 pour qu'il additionne les nombres pairs de 2 à 100. Quel est le résultat ?\rep{25pt}{\texttt{range(2, 101, 2)} ; 2550}\end{question}
+
+\end{document}
