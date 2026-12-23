@@ -1,24 +1,15 @@
 \documentclass{mmebernatchez}
-\lecon{5.3}\titrelecon{Les bissectrices d'angles}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
+\lecon{5.3}\titrelecon{Le plan cartésien}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
 \begin{document}
 
 \begin{aretenir}
-La \textbf{bissectrice} d'un angle est la demi-droite qui le partage en \textbf{deux angles égaux}.\par
-\textbf{Construction avec un compas :}
-\begin{enumerate}[itemsep=1pt]
-\item Pointe du compas au sommet : trace un arc qui coupe les deux côtés.
-\item De chaque point d'intersection, trace un arc (même ouverture) ; les deux arcs se croisent.
-\item Relie le sommet à ce point de croisement : c'est la bissectrice.
-\end{enumerate}
-On peut aussi plier le papier ou utiliser un rapporteur (on divise la mesure par 2).
+Le \textbf{plan cartésien} est formé d'un axe horizontal (axe des $x$) et d'un axe vertical (axe des $y$) qui se croisent à l'\textbf{origine} $(0,0)$.\par
+Un point est repéré par un \textbf{couple} $(x,y)$ : on avance de $x$ horizontalement, puis de $y$ verticalement.\par
+Les axes divisent le plan en 4 \textbf{quadrants}, numérotés dans le sens contraire des aiguilles d'une montre : I $(+,+)$, II $(-,+)$, III $(-,-)$, IV $(+,-)$.
 \end{aretenir}
-\begin{exemple}[Construction]
-Construis la bissectrice d'un angle de $70^\circ$.\begin{center}\begin{tikzpicture}[scale=0.8,every node/.style={font=\small}]\draw[thick] (0,0)--(3,0);\draw[thick] (0,0)--(70:3);\draw (0,0) arc (0:70:0);\node at (35:0.35){};\draw[gray] (1.5,0) arc (0:70:1.5);\ifenseignant\draw[reponse,thick] (0,0)--(35:3.2);\node[reponse] at (35:3.6){$35^\circ$};\fi\end{tikzpicture}\end{center}
+\begin{exemple}[Lire des coordonnées]
+Donne les coordonnées des sommets du triangle et leur quadrant.\begin{center}\begin{tikzpicture}[scale=0.46,every node/.style={font=\small}]\draw[gray!40] (-6,-6) grid (6,6);\draw[->,thick] (-6.3,0)--(6.3,0) node[right]{$x$};\draw[->,thick] (0,-6.3)--(0,6.3) node[above]{$y$};\node[font=\tiny,below] at (-4,0){-4};\node[font=\tiny,left] at (0,-4){-4};\node[font=\tiny,below] at (-2,0){-2};\node[font=\tiny,left] at (0,-2){-2};\node[font=\tiny,below] at (2,0){2};\node[font=\tiny,left] at (0,2){2};\node[font=\tiny,below] at (4,0){4};\node[font=\tiny,left] at (0,4){4};\draw[very thick,bleu,fill=bleu!15] (2,1)--(5,4)--(-3,3)--cycle;\node[bleu,font=\scriptsize] at (2.35,1.35){$A$};\node[bleu,font=\scriptsize] at (5.35,4.35){$B$};\node[bleu,font=\scriptsize] at (-3.35,3.35){$C$};\end{tikzpicture}\end{center}
 
-\rep{10pt}{Chaque moitié mesure $35^\circ$.}
-\end{exemple}
-\begin{exemple}[Calculer]
-La bissectrice d'un angle forme deux angles de $47^\circ$. Quelle est la mesure de l'angle ?
-\rep{25pt}{$94^\circ$}
+\rep{15pt}{$A(2,1)$ I ; $B(5,4)$ I ; $C(-3,3)$ II}
 \end{exemple}
 \end{document}

@@ -1,18 +1,19 @@
 \documentclass{mmebernatchez}
-\lecon{6.6}\titrelecon{La circonférence d'un cercle}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
+\lecon{6.6}\titrelecon{L'aire d'un cercle}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
 \begin{document}
 
 \begin{aretenir}
-Pour tout cercle, la \textbf{circonférence} (périmètre) est un peu plus que 3 fois le diamètre : le rapport $\frac{C}{d}$ est toujours le même nombre, $\pi\approx3{,}14$.
-\[ C=\pi\times d \qquad\text{ou}\qquad C=2\times\pi\times r \qquad (d=2r) \]
-\textbf{Construire un cercle :} avec un compas ouvert à la longueur du rayon. Si on connaît la circonférence, on trouve d'abord $d=\frac{C}{\pi}$, puis $r=\frac d2$.
+Si on découpe un cercle en secteurs et qu'on les réarrange, on obtient presque un \textbf{parallélogramme} de base $\frac C2=\pi r$ et de hauteur $r$. Donc :
+\[ A=\pi\times r\times r=\pi r^2 \]
+\begin{center}\begin{tikzpicture}[scale=0.55]\foreach \i in {0,...,7}{\draw[fill=bleu!20] (\i*0.9,0)--(\i*0.9+0.45,2)--(\i*0.9+0.9,0); \draw[fill=bleu!35] (\i*0.9+0.45,2)--(\i*0.9+0.9,0)--(\i*0.9+1.35,2)--cycle;}\node[below] at (3.8,0){$\pi r$};\node[left] at (0,1){$r$};\end{tikzpicture}\end{center}
+Attention : on utilise le \textbf{rayon}. Si on connaît le diamètre, on le divise d'abord par 2.
 \end{aretenir}
 \begin{exemple}[Calculer]
-a) Un cercle a un diamètre de 10~cm. Trouve sa circonférence. \quad b) Une roue a un rayon de 30~cm. Quelle distance parcourt-elle en un tour ?
-\rep{25pt}{a) $\pi\times10\approx31{,}4$ cm \quad b) $2\pi(30)\approx188{,}5$ cm}
+Trouve l'aire d'un cercle de rayon 4~cm, puis d'un cercle de diamètre 10~m.
+\rep{25pt}{$\pi(16)\approx50{,}3$ cm$^2$ ; $r=5$ : $\pi(25)\approx78{,}5$ m$^2$}
 \end{exemple}
-\begin{exemple}[À partir de la circonférence]
-Un cercle a une circonférence de 44~cm. Trouve son rayon, puis construis-le.
-\rep{25pt}{$d=44\div\pi\approx14$ cm ; $r\approx7$ cm}
+\begin{exemple}[Problème]
+Un arroseur arrose un cercle de 6~m de rayon. Quelle aire de pelouse arrose-t-il ?
+\rep{25pt}{$\pi(36)\approx113{,}1$ m$^2$}
 \end{exemple}
 \end{document}

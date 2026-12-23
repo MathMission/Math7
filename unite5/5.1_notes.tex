@@ -1,21 +1,22 @@
 \documentclass{mmebernatchez}
-\lecon{5.1}\titrelecon{Points, droites et angles}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
+\lecon{5.1}\titrelecon{Les solides et leurs propriétés}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
 \begin{document}
 
 \begin{aretenir}
-\textbf{Point} $A$ ; \textbf{droite} $AB$ (infinie dans les deux sens) ; \textbf{demi-droite} $AB$ (part de $A$) ; \textbf{segment} $AB$ (de $A$ à $B$).\par
-Des droites \textbf{parallèles} ne se croisent jamais ($\parallel$) ; des droites \textbf{perpendiculaires} se croisent à angle droit ($\perp$).\par
-Un \textbf{angle} est formé de deux demi-droites qui partent d'un même point, le \textbf{sommet}. On le mesure en degrés avec un rapporteur.
-\begin{center}\renewcommand{\arraystretch}{1.2}\begin{tabular}{|c|c|c|c|c|}\hline\rowcolor{papier} aigu & droit & obtus & plat & rentrant\\\hline $0^\circ<a<90^\circ$ & $90^\circ$ & $90^\circ<a<180^\circ$ & $180^\circ$ & $180^\circ<a<360^\circ$\\\hline\end{tabular}\end{center}
-Angles \textbf{complémentaires} : somme de $90^\circ$. \quad Angles \textbf{supplémentaires} : somme de $180^\circ$.
+\begin{center}\renewcommand{\arraystretch}{1.25}\begin{tabular}{|l|p{10.5cm}|}\hline\rowcolor{papier}Solide & Propriétés\\\hline
+Prisme & 2 bases congruentes et parallèles (polygones) ; faces latérales rectangulaires. Nommé selon sa base.\\\hline
+Pyramide & 1 base (polygone) ; faces latérales triangulaires qui se rejoignent au sommet.\\\hline
+Cylindre & 2 bases circulaires congruentes et parallèles ; une surface courbe ; aucun sommet.\\\hline\end{tabular}\end{center}
+\textbf{Symétrie plane} : un plan coupe le solide en deux moitiés qui sont des images miroirs.\par
+\textbf{Symétrie de rotation} : le solide revient sur lui-même en tournant autour d'un axe ; l'\textbf{ordre} est le nombre de fois en un tour complet.\par
+Relation d'Euler (prismes et pyramides) : sommets $-$ arêtes $+$ faces $=2$.
 \end{aretenir}
-\begin{exemple}[Classer et calculer]
-a) Classe un angle de $135^\circ$, de $47^\circ$ et de $210^\circ$. \quad b) Trouve le complément de $32^\circ$ et le supplément de $115^\circ$.
-\rep{25pt}{a) obtus, aigu, rentrant \quad b) $58^\circ$ ; $65^\circ$}
+\begin{exemple}[Classer]
+Décris un prisme à base triangulaire : faces, arêtes, sommets.
+\rep{25pt}{5 faces, 9 arêtes, 6 sommets ; $6-9+5=2$}
 \end{exemple}
-\begin{exemple}[Angles sur une droite]
-Deux angles adjacents forment un angle plat. L'un mesure $3x$ et l'autre $x$. Trouve chaque angle.\begin{center}\begin{tikzpicture}[scale=1,every node/.style={font=\small}]\draw[thick,<->] (-2.5,0)--(2.5,0);\draw[thick,->] (0,0)--(135:2);\node at (60:0.8){$3x$};\node at (160:0.9){$x$};\end{tikzpicture}\end{center}
-
-\rep{20pt}{$4x=180^\circ$, $x=45^\circ$ ; les angles mesurent $135^\circ$ et $45^\circ$.}
+\begin{exemple}[Symétrie]
+Combien de plans de symétrie a un prisme à base carrée (non cube) ? Quel est l'ordre de sa symétrie de rotation autour de l'axe vertical ?
+\rep{25pt}{5 plans (4 verticaux et 1 horizontal) ; ordre 4}
 \end{exemple}
 \end{document}

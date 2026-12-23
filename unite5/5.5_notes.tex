@@ -1,23 +1,14 @@
 \documentclass{mmebernatchez}
-\lecon{5.5}\titrelecon{Les quadrilatères}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
+\lecon{5.5}\titrelecon{Les réflexions}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
 \begin{document}
 
 \begin{aretenir}
-Un \textbf{quadrilatère} a 4 côtés. \textbf{La somme de ses angles est de $360^\circ$.}
-\begin{center}\renewcommand{\arraystretch}{1.2}\begin{tabular}{|l|l|}\hline\rowcolor{papier}Quadrilatère & Propriétés\\\hline
-trapèze & au moins une paire de côtés parallèles\\\hline
-parallélogramme & 2 paires de côtés parallèles ; côtés et angles opposés égaux\\\hline
-rectangle & parallélogramme avec 4 angles droits\\\hline
-losange & parallélogramme avec 4 côtés égaux\\\hline
-carré & rectangle et losange à la fois\\\hline
-cerf-volant & 2 paires de côtés adjacents égaux\\\hline\end{tabular}\end{center}
+Une \textbf{réflexion} retourne une figure par rapport à une droite appelée \textbf{axe de réflexion} (comme un miroir). Chaque point et son image sont à la même distance de l'axe. L'image est congruente, mais son orientation est \textbf{inversée}.\par
+Réflexion par rapport à l'\textbf{axe des $x$} : $(x,y)\rightarrow(x,-y)$. \quad Par rapport à l'\textbf{axe des $y$} : $(x,y)\rightarrow(-x,y)$.
 \end{aretenir}
-\begin{exemple}[Angle manquant]
-Un quadrilatère a des angles de $85^\circ$, $110^\circ$ et $72^\circ$. Trouve le quatrième.
-\rep{25pt}{$360-85-110-72=93^\circ$}
-\end{exemple}
-\begin{exemple}[Vrai ou faux]
-a) Tout carré est un rectangle. \quad b) Tout rectangle est un carré. \quad c) Tout losange est un parallélogramme.
-\rep{25pt}{a) vrai \quad b) faux \quad c) vrai}
+\begin{exemple}[Réflexion]
+Effectue la réflexion du triangle $A(1,1)$, $B(4,1)$, $C(1,3)$ par rapport à l'axe des $y$.\begin{center}\begin{tikzpicture}[scale=0.46,every node/.style={font=\small}]\draw[gray!40] (-6,-6) grid (6,6);\draw[->,thick] (-6.3,0)--(6.3,0) node[right]{$x$};\draw[->,thick] (0,-6.3)--(0,6.3) node[above]{$y$};\node[font=\tiny,below] at (-4,0){-4};\node[font=\tiny,left] at (0,-4){-4};\node[font=\tiny,below] at (-2,0){-2};\node[font=\tiny,left] at (0,-2){-2};\node[font=\tiny,below] at (2,0){2};\node[font=\tiny,left] at (0,2){2};\node[font=\tiny,below] at (4,0){4};\node[font=\tiny,left] at (0,4){4};\draw[very thick,bleu,fill=bleu!15] (1,1)--(4,1)--(1,3)--cycle;\node[bleu,font=\scriptsize] at (1.35,1.35){$A$};\node[bleu,font=\scriptsize] at (4.35,1.35){$B$};\node[bleu,font=\scriptsize] at (1.35,3.35){$C$};\ifenseignant \draw[very thick,reponse,fill=reponse!15] (-1,1)--(-4,1)--(-1,3)--cycle;\node[reponse,font=\scriptsize] at (-1.35,1.35){$A'$};\node[reponse,font=\scriptsize] at (-4.35,1.35){$B'$};\node[reponse,font=\scriptsize] at (-1.35,3.35){$C'$};\fi \end{tikzpicture}\end{center}
+
+\rep{15pt}{$A'(-1,1)$, $B'(-4,1)$, $C'(-1,3)$}
 \end{exemple}
 \end{document}

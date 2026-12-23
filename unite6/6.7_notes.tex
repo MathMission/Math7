@@ -1,19 +1,21 @@
 \documentclass{mmebernatchez}
-\lecon{6.7}\titrelecon{L'aire d'un cercle}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
+\lecon{6.7}\titrelecon{Le volume d'un prisme et d'un cylindre}\typedoc{Notes de cours}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
 \begin{document}
 
 \begin{aretenir}
-Si on découpe un cercle en secteurs et qu'on les réarrange, on obtient presque un \textbf{parallélogramme} de base $\frac C2=\pi r$ et de hauteur $r$. Donc :
-\[ A=\pi\times r\times r=\pi r^2 \]
-\begin{center}\begin{tikzpicture}[scale=0.55]\foreach \i in {0,...,7}{\draw[fill=bleu!20] (\i*0.9,0)--(\i*0.9+0.45,2)--(\i*0.9+0.9,0); \draw[fill=bleu!35] (\i*0.9+0.45,2)--(\i*0.9+0.9,0)--(\i*0.9+1.35,2)--cycle;}\node[below] at (3.8,0){$\pi r$};\node[left] at (0,1){$r$};\end{tikzpicture}\end{center}
-Attention : on utilise le \textbf{rayon}. Si on connaît le diamètre, on le divise d'abord par 2.
+Pour un \textbf{prisme} ou un \textbf{cylindre} :
+\[ V=A_{\text{base}}\times h \]
+Cylindre : la base est un cercle, donc $V=\pi r^2h$.\par
+Avec deux des trois mesures (aire de la base, hauteur, volume), on trouve la troisième : $h=\frac{V}{A_{\text{base}}}$ et $A_{\text{base}}=\frac Vh$.\par
+Rappel : $1\text{ cm}^3=1\text{ mL}$.
 \end{aretenir}
-\begin{exemple}[Calculer]
-Trouve l'aire d'un cercle de rayon 4~cm, puis d'un cercle de diamètre 10~m.
-\rep{25pt}{$\pi(16)\approx50{,}3$ cm$^2$ ; $r=5$ : $\pi(25)\approx78{,}5$ m$^2$}
+\begin{exemple}[Volume d'un cylindre]
+Une canette a un rayon de 3~cm et une hauteur de 12~cm. Trouve sa capacité.\begin{center}\begin{tikzpicture}[scale=0.55,every node/.style={font=\small}]\draw[thick] (0,0) ellipse (1.5 and 0.45);\draw[thick] (-1.5,0)--(-1.5,3) (1.5,0)--(1.5,3);\draw[thick] (0,3) ellipse (1.5 and 0.45);\draw (0,3)--(1.5,3) node[midway,above]{3 cm};\node[right] at (1.5,1.5){12 cm};\end{tikzpicture}\end{center}
+
+\rep{15pt}{$\pi(9)(12)\approx339{,}3$ cm$^3$, soit environ 339 mL}
 \end{exemple}
-\begin{exemple}[Problème]
-Un arroseur arrose un cercle de 6~m de rayon. Quelle aire de pelouse arrose-t-il ?
-\rep{25pt}{$\pi(36)\approx113{,}1$ m$^2$}
+\begin{exemple}[Trouver la hauteur]
+Un prisme a un volume de 240~cm$^3$ et une base de 30~cm$^2$. Quelle est sa hauteur ?
+\rep{25pt}{$240\div30=8$ cm}
 \end{exemple}
 \end{document}

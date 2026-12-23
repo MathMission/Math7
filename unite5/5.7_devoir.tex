@@ -1,15 +1,17 @@
 \documentclass{mmebernatchez}
-\lecon{5.7}\titrelecon{Les figures congruentes}\typedoc{Devoir}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
+\lecon{5.7}\titrelecon{Les homothéties et la similitude}\typedoc{Devoir}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
 \begin{document}
 
-\begin{question}$PQRS\cong WXYZ$. Si $PQ=8$~cm, $QR=5$~cm, $\angle R=110^\circ$ et $\angle S=70^\circ$, trouve $WX$, $XY$, $\angle Y$ et $\angle Z$.\rep{25pt}{$8$ cm, $5$ cm, $110^\circ$, $70^\circ$}\end{question}
+\begin{question}Effectue l'homothétie de centre l'origine et de facteur 3 du triangle $(1,0)$, $(2,0)$, $(1,1)$.\begin{center}\begin{tikzpicture}[scale=0.46,every node/.style={font=\small}]\draw[gray!40] (-6,-6) grid (6,6);\draw[->,thick] (-6.3,0)--(6.3,0) node[right]{$x$};\draw[->,thick] (0,-6.3)--(0,6.3) node[above]{$y$};\node[font=\tiny,below] at (-4,0){-4};\node[font=\tiny,left] at (0,-4){-4};\node[font=\tiny,below] at (-2,0){-2};\node[font=\tiny,left] at (0,-2){-2};\node[font=\tiny,below] at (2,0){2};\node[font=\tiny,left] at (0,2){2};\node[font=\tiny,below] at (4,0){4};\node[font=\tiny,left] at (0,4){4};\draw[very thick,bleu,fill=bleu!15] (1,0)--(2,0)--(1,1)--cycle;\ifenseignant \draw[very thick,reponse,fill=reponse!15] (3,0)--(6,0)--(3,3)--cycle;\fi \end{tikzpicture}\end{center}
+\rep{10pt}{$(3,0)$, $(6,0)$, $(3,3)$}\end{question}
 
-\begin{question}Deux rectangles ont la même aire. Sont-ils toujours congruents ? Donne un exemple.\rep{25pt}{Non : $2\times6$ et $3\times4$ ont la même aire.}\end{question}
+\begin{question}Effectue l'homothétie de facteur $\frac12$ du rectangle $(-4,-2)$, $(4,-2)$, $(4,2)$, $(-4,2)$.\begin{center}\begin{tikzpicture}[scale=0.46,every node/.style={font=\small}]\draw[gray!40] (-6,-6) grid (6,6);\draw[->,thick] (-6.3,0)--(6.3,0) node[right]{$x$};\draw[->,thick] (0,-6.3)--(0,6.3) node[above]{$y$};\node[font=\tiny,below] at (-4,0){-4};\node[font=\tiny,left] at (0,-4){-4};\node[font=\tiny,below] at (-2,0){-2};\node[font=\tiny,left] at (0,-2){-2};\node[font=\tiny,below] at (2,0){2};\node[font=\tiny,left] at (0,2){2};\node[font=\tiny,below] at (4,0){4};\node[font=\tiny,left] at (0,4){4};\draw[very thick,bleu,fill=bleu!15] (-4,-2)--(4,-2)--(4,2)--(-4,2)--cycle;\ifenseignant \draw[very thick,reponse,fill=reponse!15] (-2,-1)--(2,-1)--(2,1)--(-2,1)--cycle;\fi \end{tikzpicture}\end{center}
+\rep{10pt}{$(-2,-1)$, $(2,-1)$, $(2,1)$, $(-2,1)$}\end{question}
 
-\begin{question}Deux cercles de même rayon sont-ils congruents ? Deux carrés de même périmètre ?\rep{25pt}{Oui ; oui}\end{question}
+\begin{question}Un carré de 4~cm de côté subit une homothétie de facteur 2,5. Quelle est la longueur des côtés de l'image ? Les angles changent-ils ?\rep{25pt}{10 cm ; non, ils restent droits}\end{question}
 
-\begin{question}Sur du papier quadrillé, dessine une figure, puis une figure congruente tournée d'un quart de tour.\rep{45pt}{Dessin}\end{question}
+\begin{question}Le point $(2,5)$ devient $(6,15)$. Quel est le facteur d'échelle ?\rep{25pt}{3}\end{question}
 
-\begin{question}Nomme trois objets de ta classe qui sont congruents. Comment le vérifies-tu ?\rep{25pt}{Par exemple les pupitres ; on les superpose ou on mesure côtés et angles.}\end{question}
+\begin{question}Deux triangles ont des côtés 3, 4, 5 et 6, 8, 10. Sont-ils semblables ? Quel est le facteur ?\rep{25pt}{oui ; 2}\end{question}
 
 \end{document}

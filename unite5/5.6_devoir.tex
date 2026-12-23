@@ -1,17 +1,16 @@
 \documentclass{mmebernatchez}
-\lecon{5.6}\titrelecon{Les polygones}\typedoc{Devoir}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
+\lecon{5.6}\titrelecon{Les rotations}\typedoc{Devoir}\credit{« Grades 7 \& 8 Mathematics », CEMC, Université de Waterloo (CC BY-NC 4.0)}
 \begin{document}
 
-\begin{question}Complète le tableau.\par\begin{center}\renewcommand{\arraystretch}{1.3}\begin{tabular}{|c|c|c|c|}\hline\rowcolor{papier}Polygone & Côtés & Somme des angles & Angle (régulier)\\\hline pentagone & 5 & \blanclong{$540^\circ$} & \blanclong{$108^\circ$}\\\hline hexagone & 6 & \blanclong{$720^\circ$} & \blanclong{$120^\circ$}\\\hline octogone & 8 & \blanclong{$1080^\circ$} & \blanclong{$135^\circ$}\\\hline décagone & 10 & \blanclong{$1440^\circ$} & \blanclong{$144^\circ$}\\\hline\end{tabular}\end{center}\end{question}
+\begin{question}Effectue une rotation de $180^\circ$ du triangle $A(1,1)$, $B(4,1)$, $C(1,3)$ autour de l'origine.\begin{center}\begin{tikzpicture}[scale=0.46,every node/.style={font=\small}]\draw[gray!40] (-6,-6) grid (6,6);\draw[->,thick] (-6.3,0)--(6.3,0) node[right]{$x$};\draw[->,thick] (0,-6.3)--(0,6.3) node[above]{$y$};\node[font=\tiny,below] at (-4,0){-4};\node[font=\tiny,left] at (0,-4){-4};\node[font=\tiny,below] at (-2,0){-2};\node[font=\tiny,left] at (0,-2){-2};\node[font=\tiny,below] at (2,0){2};\node[font=\tiny,left] at (0,2){2};\node[font=\tiny,below] at (4,0){4};\node[font=\tiny,left] at (0,4){4};\draw[very thick,bleu,fill=bleu!15] (1,1)--(4,1)--(1,3)--cycle;\node[bleu,font=\scriptsize] at (1.35,1.35){$A$};\node[bleu,font=\scriptsize] at (4.35,1.35){$B$};\node[bleu,font=\scriptsize] at (1.35,3.35){$C$};\ifenseignant \draw[very thick,reponse,fill=reponse!15] (-1,-1)--(-4,-1)--(-1,-3)--cycle;\node[reponse,font=\scriptsize] at (-1.35,-0.65){$A'$};\node[reponse,font=\scriptsize] at (-4.35,-0.65){$B'$};\node[reponse,font=\scriptsize] at (-1.35,-2.65){$C'$};\fi \end{tikzpicture}\end{center}
+\rep{15pt}{$A'(-1,-1)$, $B'(-4,-1)$, $C'(-1,-3)$}\end{question}
 
-\begin{question}Un pentagone a des angles de $100^\circ$, $110^\circ$, $95^\circ$ et $125^\circ$. Trouve le cinquième angle.\rep{25pt}{$540-430=110^\circ$}\end{question}
+\begin{question}Trouve l'image de $(5,2)$ par une rotation autour de l'origine de : a) $90^\circ$ antihoraire \quad b) $180^\circ$ \quad c) $90^\circ$ horaire\rep{25pt}{a) $(-2,5)$ \quad b) $(-5,-2)$ \quad c) $(2,-5)$}\end{question}
 
-\begin{question}Un panneau d'arrêt est un octogone régulier. Combien mesure chacun de ses angles ?\rep{25pt}{$135^\circ$}\end{question}
+\begin{question}Une figure tourne de $90^\circ$ quatre fois de suite. Où se retrouve-t-elle ?\rep{25pt}{À sa position de départ ($360^\circ$)}\end{question}
 
-\begin{question}Les alvéoles des abeilles sont des hexagones réguliers. Explique pourquoi trois hexagones peuvent se rejoindre en un point sans espace.\rep{25pt}{$3\times120^\circ=360^\circ$}\end{question}
+\begin{question}Nomme la transformation : a) $(x,y)\rightarrow(x+2,\,y)$ \quad b) $(x,y)\rightarrow(-x,\,y)$ \quad c) $(x,y)\rightarrow(-x,\,-y)$\rep{25pt}{a) translation \quad b) réflexion (axe des $y$) \quad c) rotation de $180^\circ$}\end{question}
 
-\begin{question}Un polygone a une somme d'angles de $1260^\circ$. Combien a-t-il de côtés ?\rep{25pt}{$(n-2)\times180=1260$ : $n=9$}\end{question}
-
-\begin{question}Dessine un polygone concave et un polygone convexe à 5 côtés. Quelle est la différence ?\rep{35pt}{Le concave a un angle rentrant (plus de $180^\circ$).}\end{question}
+\begin{question}Un logo a une symétrie de rotation d'ordre 3 (il revient sur lui-même 3 fois en un tour). De quel angle faut-il le tourner chaque fois ?\rep{25pt}{$120^\circ$}\end{question}
 
 \end{document}
